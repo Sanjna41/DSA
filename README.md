@@ -19,6 +19,7 @@ My Data Structures and Algorithms practice in C++
 | [1672-richest-customer-wealth](https://github.com/Sanjna41/DSA/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Sanjna41/DSA/tree/main/1929-concatenation-of-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sanjna41/DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2256-minimum-average-difference](https://github.com/Sanjna41/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Sanjna41/DSA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Sanjna41/DSA/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Sanjna41/DSA/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -259,6 +260,7 @@ My Data Structures and Algorithms practice in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Sanjna41/DSA/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [2256-minimum-average-difference](https://github.com/Sanjna41/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
