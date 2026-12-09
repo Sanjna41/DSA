@@ -6,6 +6,7 @@ My Data Structures and Algorithms practice in C++
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0027-remove-element](https://github.com/Sanjna41/DSA/tree/main/0027-remove-element/) | Easy |
 | [0063-unique-paths-ii](https://github.com/Sanjna41/DSA/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Sanjna41/DSA/tree/main/0064-minimum-path-sum/) | Medium |
 | [0120-triangle](https://github.com/Sanjna41/DSA/tree/main/0120-triangle/) | Medium |
@@ -331,4 +332,8 @@ My Data Structures and Algorithms practice in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Sanjna41/DSA/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0027-remove-element](https://github.com/Sanjna41/DSA/tree/main/0027-remove-element/) | Easy |
 <!---LeetCode Topics End-->
