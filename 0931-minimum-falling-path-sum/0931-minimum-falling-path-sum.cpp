@@ -16,26 +16,28 @@ public:
     int minFallingPathSum(vector<vector<int>>& matrix) {
         int n= matrix.size();
         int m = matrix[0].size();
-        int dp[n][m];
+        vector<int> prev(m);
         for(int j =0;j<m;j++){
-            dp[0][j] = matrix[0][j];
+            prev[j] = matrix[0][j];
         }
         for(int i =1;i<n;i++){
+            vector<int> curr(m);
             for(int j = 0;j<m;j++){
-                int s = matrix[i][j] + dp[i-1][j];
+                int s = matrix[i][j] + prev[j];
                 int ld ;
-                if(j-1 >=0) ld =  matrix[i][j] +dp[i-1][j-1];
+                if(j-1 >=0) ld =  matrix[i][j] +prev[j-1];
                 else ld =1e9;
                 int rd;
-                if(j+1<m) rd =  matrix[i][j] + dp[i-1][j+1];
+                if(j+1<m) rd =  matrix[i][j] + prev[j+1];
                 else rd = 1e9;
-                dp[i][j]= min(s,min(ld,rd));
+                curr[j]= min(s,min(ld,rd));
             }
+            prev=curr;
         }
-        int mini = dp[n-1][0];
+        int mini = prev[0];
         for(int j =0;j<m;j++){
        
-           mini = min(mini,dp[n-1][j]);
+           mini = min(mini,prev[j]);
         }
         return mini;
     }
