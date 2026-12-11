@@ -12,6 +12,7 @@ My Data Structures and Algorithms practice in C++
 | [0120-triangle](https://github.com/Sanjna41/DSA/tree/main/0120-triangle/) | Medium |
 | [0198-house-robber](https://github.com/Sanjna41/DSA/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/Sanjna41/DSA/tree/main/0213-house-robber-ii/) | Medium |
+| [0322-coin-change](https://github.com/Sanjna41/DSA/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Sanjna41/DSA/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sanjna41/DSA/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sanjna41/DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -57,6 +58,7 @@ My Data Structures and Algorithms practice in C++
 | [0120-triangle](https://github.com/Sanjna41/DSA/tree/main/0120-triangle/) | Medium |
 | [0198-house-robber](https://github.com/Sanjna41/DSA/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/Sanjna41/DSA/tree/main/0213-house-robber-ii/) | Medium |
+| [0322-coin-change](https://github.com/Sanjna41/DSA/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Sanjna41/DSA/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/Sanjna41/DSA/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Sanjna41/DSA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -164,6 +166,7 @@ My Data Structures and Algorithms practice in C++
 | [0126-word-ladder-ii](https://github.com/Sanjna41/DSA/tree/main/0126-word-ladder-ii/) | Hard |
 | [0127-word-ladder](https://github.com/Sanjna41/DSA/tree/main/0127-word-ladder/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/Sanjna41/DSA/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0322-coin-change](https://github.com/Sanjna41/DSA/tree/main/0322-coin-change/) | Medium |
 | [0743-network-delay-time](https://github.com/Sanjna41/DSA/tree/main/0743-network-delay-time/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/Sanjna41/DSA/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Sanjna41/DSA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -352,6 +355,7 @@ My Data Structures and Algorithms practice in C++
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0322-coin-change](https://github.com/Sanjna41/DSA/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/Sanjna41/DSA/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Sanjna41/DSA/tree/main/1049-last-stone-weight-ii/) | Medium |
 ## 0-1 Knapsack
@@ -359,4 +363,8 @@ My Data Structures and Algorithms practice in C++
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Sanjna41/DSA/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Sanjna41/DSA/tree/main/1049-last-stone-weight-ii/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/Sanjna41/DSA/tree/main/0322-coin-change/) | Medium |
 <!---LeetCode Topics End-->
