@@ -26,16 +26,14 @@ public:
                 prev[t] = 1e9;
         }
         for (int i = 1; i < n; i++) {
-            vector<int> curr(amount+1);
-            for (int t = 0; t <= amount; t++) {
+            
+            for (int t = coins[i]; t <= amount; t++) {
                 int np = prev[t] ;
-                int p = 1e9;
-                if (t >= coins[i]) {
-                    p = 1 + curr[t - coins[i]];
-                }
-                curr[t] = min(p, np);
+                
+                 int   p = 1 + prev[t - coins[i]];
+                   prev[t] = min(p, np);
             }
-            prev = curr;
+           
         }
         int ans = prev[amount];
        return (ans >= 1e9) ? -1 : ans;
