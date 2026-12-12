@@ -70,6 +70,7 @@ My Data Structures and Algorithms practice in C++
 | [0931-minimum-falling-path-sum](https://github.com/Sanjna41/DSA/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Sanjna41/DSA/tree/main/1049-last-stone-weight-ii/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/Sanjna41/DSA/tree/main/1143-longest-common-subsequence/) | Medium |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Sanjna41/DSA/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Sanjna41/DSA/tree/main/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium |
 | [1463-cherry-pickup-ii](https://github.com/Sanjna41/DSA/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Sanjna41/DSA/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
@@ -134,6 +135,7 @@ My Data Structures and Algorithms practice in C++
 | [1021-remove-outermost-parentheses](https://github.com/Sanjna41/DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Sanjna41/DSA/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/Sanjna41/DSA/tree/main/1143-longest-common-subsequence/) | Medium |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Sanjna41/DSA/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Sanjna41/DSA/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Sanjna41/DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/Sanjna41/DSA/tree/main/2409-count-days-spent-together/) | Easy |
