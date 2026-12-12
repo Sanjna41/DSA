@@ -17,7 +17,7 @@ public:
             
                 
             }
-            dp=curr;
+           swap(dp,curr);
         }
         return dp[n];
      }
