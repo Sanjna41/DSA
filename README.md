@@ -57,6 +57,7 @@ My Data Structures and Algorithms practice in C++
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/Sanjna41/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/Sanjna41/DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0044-wildcard-matching](https://github.com/Sanjna41/DSA/tree/main/0044-wildcard-matching/) | Hard |
 | [0063-unique-paths-ii](https://github.com/Sanjna41/DSA/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Sanjna41/DSA/tree/main/0064-minimum-path-sum/) | Medium |
 | [0072-edit-distance](https://github.com/Sanjna41/DSA/tree/main/0072-edit-distance/) | Medium |
@@ -130,6 +131,7 @@ My Data Structures and Algorithms practice in C++
 | [0020-valid-parentheses](https://github.com/Sanjna41/DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/Sanjna41/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/Sanjna41/DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0044-wildcard-matching](https://github.com/Sanjna41/DSA/tree/main/0044-wildcard-matching/) | Hard |
 | [0072-edit-distance](https://github.com/Sanjna41/DSA/tree/main/0072-edit-distance/) | Medium |
 | [0115-distinct-subsequences](https://github.com/Sanjna41/DSA/tree/main/0115-distinct-subsequences/) | Hard |
 | [0126-word-ladder-ii](https://github.com/Sanjna41/DSA/tree/main/0126-word-ladder-ii/) | Hard |
@@ -204,6 +206,7 @@ My Data Structures and Algorithms practice in C++
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0044-wildcard-matching](https://github.com/Sanjna41/DSA/tree/main/0044-wildcard-matching/) | Hard |
 | [0678-valid-parenthesis-string](https://github.com/Sanjna41/DSA/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sanjna41/DSA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Sanjna41/DSA/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
@@ -404,4 +407,8 @@ My Data Structures and Algorithms practice in C++
 | [0583-delete-operation-for-two-strings](https://github.com/Sanjna41/DSA/tree/main/0583-delete-operation-for-two-strings/) | Medium |
 | [1092-shortest-common-supersequence](https://github.com/Sanjna41/DSA/tree/main/1092-shortest-common-supersequence/) | Hard |
 | [1143-longest-common-subsequence](https://github.com/Sanjna41/DSA/tree/main/1143-longest-common-subsequence/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0044-wildcard-matching](https://github.com/Sanjna41/DSA/tree/main/0044-wildcard-matching/) | Hard |
 <!---LeetCode Topics End-->
