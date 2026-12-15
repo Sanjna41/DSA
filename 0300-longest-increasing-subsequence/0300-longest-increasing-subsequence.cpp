@@ -9,16 +9,19 @@ public:
     // }
     int lengthOfLIS(vector<int>& nums) {
         int n = nums.size();
-        vector<int> dp(n , 1);
-        int maxi =1;
-        for (int i = 0; i <= n-1; i++) {
-            for (int prev = 0; prev <i; prev++) {
-                if ( nums[i] > nums[prev])
-                    dp[i] = max(dp[i], 1+dp[prev]);
-                 maxi = max(maxi,dp[i]);
+        vector<int> temp;
+        temp.push_back(nums[0]);
+        int len =1;
+        for (int i = 1; i <= n - 1; i++) {
+            if (nums[i] > temp.back()){
+                temp.push_back(nums[i]);
+                len++;
             }
-           
+            else {
+                int ind = lower_bound(temp.begin(), temp.end(), nums[i])- temp.begin();
+                temp[ind] = nums[i];
+            }
         }
-        return maxi;
+        return temp.size();
     }
 };
