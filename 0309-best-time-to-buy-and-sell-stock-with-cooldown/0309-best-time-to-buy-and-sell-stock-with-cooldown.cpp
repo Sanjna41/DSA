@@ -8,16 +8,15 @@ public:
     
         for (int i = n - 1; i >= 0; i--) {
             
-            for (int b = 0; b <= 1; b++) {
-                int pro =0;
-                if (b == 1)
-                    pro = max({-prices[i] + dp[i + 1][0],
+                
+               
+                    dp[i][1] = max({-prices[i] + dp[i + 1][0],
                                0 +dp[i + 1][1]});
-                else
-                    pro = max({prices[i] + dp[i + 2][1],
+            
+                    dp[i][0] = max({prices[i] + dp[i + 2][1],
                                dp[i + 1][0]});
-                dp[i][b] = pro;
-            }
+                
+            
         }
         return dp[0][1];
     }
