@@ -22,19 +22,20 @@ public:
     int maxProfit(vector<int>& prices) {
         int n = prices.size();
        
-        vector<vector<int>> dp(n+1, vector<int>(5, 0));
+        vector<int> dp(5, 0);
+        vector<int> curr(5, 0);
         for (int i = n - 1; i >= 0; i--) {
             for (int t = 0; t < 4; t++) {
                     if (t%2==0) {
-                        dp[i][t] = max({-prices[i] + dp[i+1][t+1],
-                                               dp[i+1][t]});
+                     curr[t] = max({-prices[i] + dp[t+1],
+                                               dp[t]});
                     } else
-                        dp[i][t] =max({prices[i] + dp[i+1][t+1],dp[i+1][t]});
+                        curr[t] =max({prices[i] + dp[t+1],dp[t]});
                 
 
             }
-            // dp=curr;
+            dp=curr;
         }
-        return dp[0][0];
+        return dp[0];
     }
 };
