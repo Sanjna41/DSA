@@ -28,6 +28,7 @@ My Data Structures and Algorithms practice in C++
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Sanjna41/DSA/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/Sanjna41/DSA/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0931-minimum-falling-path-sum](https://github.com/Sanjna41/DSA/tree/main/0931-minimum-falling-path-sum/) | Medium |
+| [1048-longest-string-chain](https://github.com/Sanjna41/DSA/tree/main/1048-longest-string-chain/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Sanjna41/DSA/tree/main/1049-last-stone-weight-ii/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Sanjna41/DSA/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1463-cherry-pickup-ii](https://github.com/Sanjna41/DSA/tree/main/1463-cherry-pickup-ii/) | Hard |
@@ -92,6 +93,7 @@ My Data Structures and Algorithms practice in C++
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Sanjna41/DSA/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Sanjna41/DSA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/Sanjna41/DSA/tree/main/0931-minimum-falling-path-sum/) | Medium |
+| [1048-longest-string-chain](https://github.com/Sanjna41/DSA/tree/main/1048-longest-string-chain/) | Medium |
 | [1049-last-stone-weight-ii](https://github.com/Sanjna41/DSA/tree/main/1049-last-stone-weight-ii/) | Medium |
 | [1092-shortest-common-supersequence](https://github.com/Sanjna41/DSA/tree/main/1092-shortest-common-supersequence/) | Hard |
 | [1143-longest-common-subsequence](https://github.com/Sanjna41/DSA/tree/main/1143-longest-common-subsequence/) | Medium |
@@ -165,6 +167,7 @@ My Data Structures and Algorithms practice in C++
 | [0856-score-of-parentheses](https://github.com/Sanjna41/DSA/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sanjna41/DSA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/Sanjna41/DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
+| [1048-longest-string-chain](https://github.com/Sanjna41/DSA/tree/main/1048-longest-string-chain/) | Medium |
 | [1092-shortest-common-supersequence](https://github.com/Sanjna41/DSA/tree/main/1092-shortest-common-supersequence/) | Hard |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Sanjna41/DSA/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/Sanjna41/DSA/tree/main/1143-longest-common-subsequence/) | Medium |
@@ -199,6 +202,7 @@ My Data Structures and Algorithms practice in C++
 | ------- | ------- |
 | [0126-word-ladder-ii](https://github.com/Sanjna41/DSA/tree/main/0126-word-ladder-ii/) | Hard |
 | [0127-word-ladder](https://github.com/Sanjna41/DSA/tree/main/0127-word-ladder/) | Hard |
+| [1048-longest-string-chain](https://github.com/Sanjna41/DSA/tree/main/1048-longest-string-chain/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Sanjna41/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Sanjna41/DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Sanjna41/DSA/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
@@ -311,6 +315,7 @@ My Data Structures and Algorithms practice in C++
 | ------- | ------- |
 | [0368-largest-divisible-subset](https://github.com/Sanjna41/DSA/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sanjna41/DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [1048-longest-string-chain](https://github.com/Sanjna41/DSA/tree/main/1048-longest-string-chain/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sanjna41/DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Sanjna41/DSA/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Sanjna41/DSA/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
@@ -406,6 +411,7 @@ My Data Structures and Algorithms practice in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0027-remove-element](https://github.com/Sanjna41/DSA/tree/main/0027-remove-element/) | Easy |
+| [1048-longest-string-chain](https://github.com/Sanjna41/DSA/tree/main/1048-longest-string-chain/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
