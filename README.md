@@ -81,6 +81,7 @@ My Data Structures and Algorithms practice in C++
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sanjna41/DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Sanjna41/DSA/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Sanjna41/DSA/tree/main/0123-best-time-to-buy-and-sell-stock-iii/) | Hard |
+| [0132-palindrome-partitioning-ii](https://github.com/Sanjna41/DSA/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Sanjna41/DSA/tree/main/0188-best-time-to-buy-and-sell-stock-iv/) | Hard |
 | [0198-house-robber](https://github.com/Sanjna41/DSA/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/Sanjna41/DSA/tree/main/0213-house-robber-ii/) | Medium |
@@ -167,6 +168,7 @@ My Data Structures and Algorithms practice in C++
 | [0115-distinct-subsequences](https://github.com/Sanjna41/DSA/tree/main/0115-distinct-subsequences/) | Hard |
 | [0126-word-ladder-ii](https://github.com/Sanjna41/DSA/tree/main/0126-word-ladder-ii/) | Hard |
 | [0127-word-ladder](https://github.com/Sanjna41/DSA/tree/main/0127-word-ladder/) | Hard |
+| [0132-palindrome-partitioning-ii](https://github.com/Sanjna41/DSA/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/Sanjna41/DSA/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0412-fizz-buzz](https://github.com/Sanjna41/DSA/tree/main/0412-fizz-buzz/) | Easy |
 | [0516-longest-palindromic-subsequence](https://github.com/Sanjna41/DSA/tree/main/0516-longest-palindromic-subsequence/) | Medium |
