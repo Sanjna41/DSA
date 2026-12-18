@@ -366,6 +366,7 @@ My Data Structures and Algorithms practice in C++
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0007-reverse-integer](https://github.com/Sanjna41/DSA/tree/main/0007-reverse-integer/) | Medium |
 | [0368-largest-divisible-subset](https://github.com/Sanjna41/DSA/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0412-fizz-buzz](https://github.com/Sanjna41/DSA/tree/main/0412-fizz-buzz/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sanjna41/DSA/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
