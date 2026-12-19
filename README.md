@@ -17,6 +17,7 @@ My Data Structures and Algorithms practice in C++
 | [0198-house-robber](https://github.com/Sanjna41/DSA/tree/main/0198-house-robber/) | Medium |
 | [0204-count-primes](https://github.com/Sanjna41/DSA/tree/main/0204-count-primes/) | Medium |
 | [0213-house-robber-ii](https://github.com/Sanjna41/DSA/tree/main/0213-house-robber-ii/) | Medium |
+| [0217-contains-duplicate](https://github.com/Sanjna41/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/Sanjna41/DSA/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Sanjna41/DSA/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0312-burst-balloons](https://github.com/Sanjna41/DSA/tree/main/0312-burst-balloons/) | Hard |
@@ -219,6 +220,7 @@ My Data Structures and Algorithms practice in C++
 | ------- | ------- |
 | [0126-word-ladder-ii](https://github.com/Sanjna41/DSA/tree/main/0126-word-ladder-ii/) | Hard |
 | [0127-word-ladder](https://github.com/Sanjna41/DSA/tree/main/0127-word-ladder/) | Hard |
+| [0217-contains-duplicate](https://github.com/Sanjna41/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/Sanjna41/DSA/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1048-longest-string-chain](https://github.com/Sanjna41/DSA/tree/main/1048-longest-string-chain/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Sanjna41/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -331,6 +333,7 @@ My Data Structures and Algorithms practice in C++
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0217-contains-duplicate](https://github.com/Sanjna41/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0368-largest-divisible-subset](https://github.com/Sanjna41/DSA/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sanjna41/DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1048-longest-string-chain](https://github.com/Sanjna41/DSA/tree/main/1048-longest-string-chain/) | Medium |
