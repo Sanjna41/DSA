@@ -2,13 +2,14 @@ class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
         int n = nums.size();
-        unordered_set<int> freq;
-        for(auto num:nums){
-            if(freq.count(num)){
+        sort(nums.begin(),nums.end());      
+        for(int i = 1; i < n; i++){
+            if(nums[i] == nums[i - 1]){
                 return true;
             }
-            freq.insert(num);
+            
         }
         return false;
+    
     }
 };
