@@ -119,6 +119,7 @@ My Data Structures and Algorithms practice in C++
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Sanjna41/DSA/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Sanjna41/DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sanjna41/DSA/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/Sanjna41/DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Sanjna41/DSA/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2742-painting-the-walls](https://github.com/Sanjna41/DSA/tree/main/2742-painting-the-walls/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Sanjna41/DSA/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
@@ -194,6 +195,7 @@ My Data Structures and Algorithms practice in C++
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Sanjna41/DSA/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Sanjna41/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Sanjna41/DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/Sanjna41/DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/Sanjna41/DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/Sanjna41/DSA/tree/main/2409-count-days-spent-together/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sanjna41/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -228,6 +230,7 @@ My Data Structures and Algorithms practice in C++
 | [0217-contains-duplicate](https://github.com/Sanjna41/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/Sanjna41/DSA/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1048-longest-string-chain](https://github.com/Sanjna41/DSA/tree/main/1048-longest-string-chain/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/Sanjna41/DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/Sanjna41/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Sanjna41/DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Sanjna41/DSA/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
