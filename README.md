@@ -387,6 +387,7 @@ My Data Structures and Algorithms practice in C++
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/Sanjna41/DSA/tree/main/0007-reverse-integer/) | Medium |
 | [0204-count-primes](https://github.com/Sanjna41/DSA/tree/main/0204-count-primes/) | Medium |
+| [0319-bulb-switcher](https://github.com/Sanjna41/DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [0368-largest-divisible-subset](https://github.com/Sanjna41/DSA/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0412-fizz-buzz](https://github.com/Sanjna41/DSA/tree/main/0412-fizz-buzz/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sanjna41/DSA/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -516,4 +517,8 @@ My Data Structures and Algorithms practice in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sanjna41/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Sanjna41/DSA/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
