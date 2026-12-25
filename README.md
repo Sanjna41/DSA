@@ -246,6 +246,7 @@ My Data Structures and Algorithms practice in C++
 | [0127-word-ladder](https://github.com/Sanjna41/DSA/tree/main/0127-word-ladder/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/Sanjna41/DSA/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0322-coin-change](https://github.com/Sanjna41/DSA/tree/main/0322-coin-change/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Sanjna41/DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0743-network-delay-time](https://github.com/Sanjna41/DSA/tree/main/0743-network-delay-time/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/Sanjna41/DSA/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Sanjna41/DSA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -284,6 +285,7 @@ My Data Structures and Algorithms practice in C++
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Sanjna41/DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0743-network-delay-time](https://github.com/Sanjna41/DSA/tree/main/0743-network-delay-time/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/Sanjna41/DSA/tree/main/0778-swim-in-rising-water/) | Hard |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Sanjna41/DSA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -365,6 +367,7 @@ My Data Structures and Algorithms practice in C++
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Sanjna41/DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Sanjna41/DSA/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Sanjna41/DSA/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Sanjna41/DSA/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
@@ -393,6 +396,7 @@ My Data Structures and Algorithms practice in C++
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sanjna41/DSA/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sanjna41/DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0507-perfect-number](https://github.com/Sanjna41/DSA/tree/main/0507-perfect-number/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Sanjna41/DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Sanjna41/DSA/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Sanjna41/DSA/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [2409-count-days-spent-together](https://github.com/Sanjna41/DSA/tree/main/2409-count-days-spent-together/) | Easy |
