@@ -68,6 +68,7 @@ My Data Structures and Algorithms practice in C++
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Sanjna41/DSA/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sanjna41/DSA/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Sanjna41/DSA/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/Sanjna41/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Sanjna41/DSA/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Sanjna41/DSA/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Sanjna41/DSA/tree/main/3886-sum-of-sortable-integers/) | Hard |
@@ -239,6 +240,7 @@ My Data Structures and Algorithms practice in C++
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Sanjna41/DSA/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sanjna41/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Sanjna41/DSA/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Sanjna41/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -356,6 +358,7 @@ My Data Structures and Algorithms practice in C++
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Sanjna41/DSA/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Sanjna41/DSA/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sanjna41/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Sanjna41/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3886-sum-of-sortable-integers](https://github.com/Sanjna41/DSA/tree/main/3886-sum-of-sortable-integers/) | Hard |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -379,6 +382,7 @@ My Data Structures and Algorithms practice in C++
 | [0412-fizz-buzz](https://github.com/Sanjna41/DSA/tree/main/0412-fizz-buzz/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Sanjna41/DSA/tree/main/1929-concatenation-of-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Sanjna41/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Sanjna41/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
