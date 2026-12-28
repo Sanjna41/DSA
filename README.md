@@ -75,6 +75,7 @@ My Data Structures and Algorithms practice in C++
 | [3886-sum-of-sortable-integers](https://github.com/Sanjna41/DSA/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Sanjna41/DSA/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Sanjna41/DSA/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sanjna41/DSA/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -394,6 +395,7 @@ My Data Structures and Algorithms practice in C++
 | [0560-subarray-sum-equals-k](https://github.com/Sanjna41/DSA/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/Sanjna41/DSA/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Sanjna41/DSA/tree/main/2256-minimum-average-difference/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sanjna41/DSA/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
