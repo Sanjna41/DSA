@@ -204,6 +204,7 @@ My Data Structures and Algorithms practice in C++
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sanjna41/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Sanjna41/DSA/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Sanjna41/DSA/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Sanjna41/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Sanjna41/DSA/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -389,6 +390,7 @@ My Data Structures and Algorithms practice in C++
 | [1929-concatenation-of-array](https://github.com/Sanjna41/DSA/tree/main/1929-concatenation-of-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Sanjna41/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/Sanjna41/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Sanjna41/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -417,6 +419,7 @@ My Data Structures and Algorithms practice in C++
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sanjna41/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Sanjna41/DSA/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3886-sum-of-sortable-integers](https://github.com/Sanjna41/DSA/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/Sanjna41/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
