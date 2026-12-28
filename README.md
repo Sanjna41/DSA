@@ -18,6 +18,7 @@ My Data Structures and Algorithms practice in C++
 | [0204-count-primes](https://github.com/Sanjna41/DSA/tree/main/0204-count-primes/) | Medium |
 | [0213-house-robber-ii](https://github.com/Sanjna41/DSA/tree/main/0213-house-robber-ii/) | Medium |
 | [0217-contains-duplicate](https://github.com/Sanjna41/DSA/tree/main/0217-contains-duplicate/) | Easy |
+| [0268-missing-number](https://github.com/Sanjna41/DSA/tree/main/0268-missing-number/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/Sanjna41/DSA/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Sanjna41/DSA/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0312-burst-balloons](https://github.com/Sanjna41/DSA/tree/main/0312-burst-balloons/) | Hard |
@@ -229,6 +230,7 @@ My Data Structures and Algorithms practice in C++
 | [0126-word-ladder-ii](https://github.com/Sanjna41/DSA/tree/main/0126-word-ladder-ii/) | Hard |
 | [0127-word-ladder](https://github.com/Sanjna41/DSA/tree/main/0127-word-ladder/) | Hard |
 | [0217-contains-duplicate](https://github.com/Sanjna41/DSA/tree/main/0217-contains-duplicate/) | Easy |
+| [0268-missing-number](https://github.com/Sanjna41/DSA/tree/main/0268-missing-number/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/Sanjna41/DSA/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1048-longest-string-chain](https://github.com/Sanjna41/DSA/tree/main/1048-longest-string-chain/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/Sanjna41/DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
@@ -279,6 +281,7 @@ My Data Structures and Algorithms practice in C++
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/Sanjna41/DSA/tree/main/0268-missing-number/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/Sanjna41/DSA/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/Sanjna41/DSA/tree/main/0778-swim-in-rising-water/) | Hard |
 | [1631-path-with-minimum-effort](https://github.com/Sanjna41/DSA/tree/main/1631-path-with-minimum-effort/) | Medium |
@@ -348,6 +351,7 @@ My Data Structures and Algorithms practice in C++
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/Sanjna41/DSA/tree/main/0217-contains-duplicate/) | Easy |
+| [0268-missing-number](https://github.com/Sanjna41/DSA/tree/main/0268-missing-number/) | Easy |
 | [0368-largest-divisible-subset](https://github.com/Sanjna41/DSA/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sanjna41/DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1048-longest-string-chain](https://github.com/Sanjna41/DSA/tree/main/1048-longest-string-chain/) | Medium |
@@ -370,6 +374,7 @@ My Data Structures and Algorithms practice in C++
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/Sanjna41/DSA/tree/main/0268-missing-number/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/Sanjna41/DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Sanjna41/DSA/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Sanjna41/DSA/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
@@ -394,6 +399,7 @@ My Data Structures and Algorithms practice in C++
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/Sanjna41/DSA/tree/main/0007-reverse-integer/) | Medium |
 | [0204-count-primes](https://github.com/Sanjna41/DSA/tree/main/0204-count-primes/) | Medium |
+| [0268-missing-number](https://github.com/Sanjna41/DSA/tree/main/0268-missing-number/) | Easy |
 | [0319-bulb-switcher](https://github.com/Sanjna41/DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [0368-largest-divisible-subset](https://github.com/Sanjna41/DSA/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0412-fizz-buzz](https://github.com/Sanjna41/DSA/tree/main/0412-fizz-buzz/) | Easy |
