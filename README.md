@@ -9,6 +9,7 @@ My Data Structures and Algorithms practice in C++
 | [0027-remove-element](https://github.com/Sanjna41/DSA/tree/main/0027-remove-element/) | Easy |
 | [0063-unique-paths-ii](https://github.com/Sanjna41/DSA/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Sanjna41/DSA/tree/main/0064-minimum-path-sum/) | Medium |
+| [0119-pascals-triangle-ii](https://github.com/Sanjna41/DSA/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0120-triangle](https://github.com/Sanjna41/DSA/tree/main/0120-triangle/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sanjna41/DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Sanjna41/DSA/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
@@ -86,6 +87,7 @@ My Data Structures and Algorithms practice in C++
 | [0064-minimum-path-sum](https://github.com/Sanjna41/DSA/tree/main/0064-minimum-path-sum/) | Medium |
 | [0072-edit-distance](https://github.com/Sanjna41/DSA/tree/main/0072-edit-distance/) | Medium |
 | [0115-distinct-subsequences](https://github.com/Sanjna41/DSA/tree/main/0115-distinct-subsequences/) | Hard |
+| [0119-pascals-triangle-ii](https://github.com/Sanjna41/DSA/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0120-triangle](https://github.com/Sanjna41/DSA/tree/main/0120-triangle/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sanjna41/DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Sanjna41/DSA/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
