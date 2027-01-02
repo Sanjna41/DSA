@@ -203,6 +203,7 @@ My Data Structures and Algorithms practice in C++
 | [1143-longest-common-subsequence](https://github.com/Sanjna41/DSA/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Sanjna41/DSA/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Sanjna41/DSA/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Sanjna41/DSA/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Sanjna41/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sanjna41/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Sanjna41/DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
@@ -243,6 +244,7 @@ My Data Structures and Algorithms practice in C++
 | [0268-missing-number](https://github.com/Sanjna41/DSA/tree/main/0268-missing-number/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/Sanjna41/DSA/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1048-longest-string-chain](https://github.com/Sanjna41/DSA/tree/main/1048-longest-string-chain/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Sanjna41/DSA/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sanjna41/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/Sanjna41/DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/Sanjna41/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
